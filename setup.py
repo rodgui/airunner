@@ -120,7 +120,7 @@ setup(
         "tokenizers==0.21.1",
         "optimum==1.24.0",
         "numpy==2.2.5",
-        "pillow==12.2.0",
+        "pillow==12.3.0",
         "alembic==1.15.2",
         "aiosqlite==0.21.0",
         "sqlalchemy==2.0.38",
