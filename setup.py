@@ -124,7 +124,7 @@ setup(
         "alembic==1.15.2",
         "aiosqlite==0.21.0",
         "sqlalchemy==2.0.38",
-        "setuptools==78.1.1",
+        "setuptools==83.0.0",
         "facehuggershield==0.1.13",
         "etils[epath]==1.12.2",
     ],
